@@ -1,0 +1,5 @@
+Manifest.toml
+/test/regression/out/
+__pycache__/
+/tables/
+scripts/testset/COMMIT

@@ -1,0 +1,8 @@
+[deps]
+Arrow = "69666777-d1a9-59fb-9406-91d4454c9d45"
+Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
+GaiaTempest = "7641d7f6-051b-4f4b-8e64-25842612998e"
+GaiaTwin = "586df79b-8e4f-489e-bed4-2bfee805417f"
+JLD2 = "033835bb-8acc-5ee8-8aae-3f567f8a3819"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+StatsBase = "2913bbd2-ae8a-5f71-8c99-4fb6c76f3a91"

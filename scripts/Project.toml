@@ -1,0 +1,9 @@
+[deps]
+Arrow = "69666777-d1a9-59fb-9406-91d4454c9d45"
+Dates = "ade2ca70-3891-5945-98fb-dc099432e06a"
+GaiaTwin = "586df79b-8e4f-489e-bed4-2bfee805417f"
+JSON = "682c06a0-de6a-54ab-a142-c8b1cf79cde6"
+SpecialFunctions = "276daf66-3868-5448-9aa4-cd146d93841b"
+
+[sources]
+GaiaTwin = {path = ".."}

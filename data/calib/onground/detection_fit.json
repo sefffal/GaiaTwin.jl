@@ -1,0 +1,242 @@
+{
+ "n14": [
+  {
+   "dr3": 0.4295,
+   "dG": [
+    -0.1,
+    2.0
+   ],
+   "model": 0.25768126348927317,
+   "model_production": 0.2677124907747711,
+   "rho": [
+    0.5,
+    1.0
+   ],
+   "model_2p_lower_bound": 0.6420273333999068
+  },
+  {
+   "dr3": 0.7524,
+   "dG": [
+    -0.1,
+    2.0
+   ],
+   "model": 0.6161614184783194,
+   "model_production": 0.5825876899141873,
+   "rho": [
+    1.0,
+    1.5
+   ],
+   "model_2p_lower_bound": 0.11753835792755196
+  },
+  {
+   "dr3": 0.8841,
+   "dG": [
+    -0.1,
+    2.0
+   ],
+   "model": 0.9574115619956427,
+   "model_production": 0.9573286179307251,
+   "rho": [
+    1.5,
+    2.0
+   ],
+   "model_2p_lower_bound": 4.793649924666891e-7
+  },
+  {
+   "dr3": 0.3078,
+   "dG": [
+    2.0,
+    4.0
+   ],
+   "model": 0.2206018379143384,
+   "model_production": 0.2137081955853745,
+   "rho": [
+    0.5,
+    1.0
+   ],
+   "model_2p_lower_bound": 0.6443332659004333
+  },
+  {
+   "dr3": 0.513,
+   "dG": [
+    2.0,
+    4.0
+   ],
+   "model": 0.45342449575433935,
+   "model_production": 0.44754530220692695,
+   "rho": [
+    1.0,
+    1.5
+   ],
+   "model_2p_lower_bound": 0.3069162857898229
+  },
+  {
+   "dr3": 0.7204,
+   "dG": [
+    2.0,
+    4.0
+   ],
+   "model": 0.8151350625071638,
+   "model_production": 0.8151005993778716,
+   "rho": [
+    1.5,
+    2.0
+   ],
+   "model_2p_lower_bound": 0.001703698092181557
+  },
+  {
+   "dr3": 0.3486,
+   "dG": [
+    4.0,
+    6.0
+   ],
+   "model": 0.3213166827155923,
+   "model_production": 0.3212119020846456,
+   "rho": [
+    1.0,
+    1.5
+   ],
+   "model_2p_lower_bound": 0.45781659796931845
+  },
+  {
+   "dr3": 0.5631,
+   "dG": [
+    4.0,
+    6.0
+   ],
+   "model": 0.5758637942851921,
+   "model_production": 0.5758582725569101,
+   "rho": [
+    1.5,
+    2.0
+   ],
+   "model_2p_lower_bound": 0.05983004609978446
+  }
+ ],
+ "model": "p_det = V(G + dG) * S(dG, rho) * [D + (1 - D) w], D = 1 - (1 - d_sm [o + (1 - o) eps_in]) (1 - eps_gr p_mp_c), V the companion's VPU threshold; see scripts/onground/model.jl",
+ "threshold_source": "GaiaTwin VPUThreshold defaults = data/calib/onground/vpu_threshold.json (scripts/onground/fit_vpu_threshold.py)",
+ "eps_gr_zero_fit": {
+  "e0": -0.9268654550607615,
+  "nll": 843.3832657586945,
+  "e2": 0.40078224966236375,
+  "e1": -0.5218438036870332
+ },
+ "eps_gr": 0.09324407420928991,
+ "eps_gr_free_fit": {
+  "e0": -1.726858771552561,
+  "nll": 834.3890554807532,
+  "e2": 0.6320786502193875,
+  "eps_gr": 0.09324407420928991,
+  "e1": -0.4954449539640184
+ },
+ "version": "det2",
+ "eps_gr_adopted_rule": "kept only if it lowers the DR3 nll by more than 2; DR3 created no sources from IDU multi-peak detections (Holl+2023b §3.1), DR4 does (Holl+2023b §7.7; DR4 data model matched_multi_peak_transits)",
+ "wds_two": {
+  "dr3": [
+   0.030434782608695653,
+   0.17543859649122806,
+   0.5076530612244898
+  ],
+  "model": [
+   0.011196681121454033,
+   0.20188485205326892,
+   0.503665453616768
+  ],
+  "model_production": [
+   1.0417634182145883e-68,
+   4.032327443372688e-51,
+   4.6581174784603434e-38
+  ],
+  "rho": [
+   0.2,
+   0.3,
+   0.4
+  ]
+ },
+ "nll_production_p_sm": {
+  "orb6": 318.6947119019733,
+  "n14": 15.422025515453742,
+  "wds": 7819.578975807779,
+  "total": 8153.695713225206
+ },
+ "det1_comparison": {
+  "wds_no_threshold": [
+   0.011196681121454033,
+   0.20188485205326892,
+   0.503665453616768
+  ],
+  "params": {
+   "e0": -1.726858771552561,
+   "e2": 0.6320786502193875,
+   "eps_gr": 0.09324407420928991,
+   "e1": -0.4954449539640184
+  },
+  "nll_no_threshold": {
+   "orb6": 294.876756954324,
+   "n14": 13.725906013477138,
+   "wds": 525.7863925122879,
+   "total": 834.389055480089
+  },
+  "nll_with_threshold": {
+   "orb6": 294.876756954324,
+   "n14": 13.725906014141284,
+   "wds": 525.7863925122879,
+   "total": 834.3890554807532
+  },
+  "n14_no_threshold": [
+   0.25768126348927317,
+   0.6161614184783194,
+   0.9574115619956427,
+   0.2206018379143384,
+   0.45342449575433935,
+   0.8151350625071638,
+   0.3213166829010209,
+   0.5758637945469121
+  ]
+ },
+ "eps_in": "logit eps_in = e0 + e1 dG + e2 (G - 9.0), G the primary's (table) magnitude",
+ "nll": {
+  "orb6": 294.876756954324,
+  "n14": 13.725906014141284,
+  "wds": 525.7863925122879,
+  "total": 834.3890554807532
+ },
+ "e2": 0.6320786502193875,
+ "date": "2026-11-27",
+ "e0": -1.726858771552561,
+ "fixed": {
+  "veto": "VetoOnboard{SMResolution}(SMResolution(0.049787068367863944, 0.6616283901185024, 5.518226792188078, 1278.8591972624079, 736.2586113176189, 20.0, 8.0, 0.0, :full, 8.0, 4.0, true, VPUThreshold(20.7032, 0.1241, 0.5574, 0.801)), 3.485548563842819, 8.422155010201058, 0.31770067708500416, 0.11732198276362804, 0.0, 8.0)",
+  "G_pivot": 9.0,
+  "box_al_mas": 1278.8591972624079,
+  "N_MIN": 5,
+  "closure_u0": 0.6666666666666666,
+  "dup_radius_mas_DR3": 180.0,
+  "eps_label_orb6": 0.07005489507384474,
+  "box_ac_mas": 736.2586113176189
+ },
+ "threshold": {
+  "sigma_core": 0.1241,
+  "sigma_wide": 0.5574,
+  "g_lim": 20.7032,
+  "f_wide": 0.801
+ },
+ "e1": -0.4954449539640184,
+ "inputs": {
+  "orb6": "$GAIATWIN_PROJECT/gaia/GaiaTwin-regression-data/orb6_resolved_sample.arrow",
+  "n14": "$GAIATWIN_PROJECT/gaia/GaiaTwin-regression-data/pairs_n14.arrow",
+  "sm_components": "$GAIATWIN_PROJECT/gaia/GaiaTwin-onground-data/sm_components_G22_cv1_ph32.arrow",
+  "wds": "$GAIATWIN_PROJECT/dr4/GaiaTwin-smthr/data/calib/onground/targets/wds_near_equal_two.csv",
+  "n14_targets": "$GAIATWIN_PROJECT/dr4/GaiaTwin-smthr/test/regression/targets/n14_survival_vs_rho_dG.csv",
+  "sm_components_meta": {
+   "source_table": "$GAIATWIN_PROJECT/gaia/pop-synth/refsbc_tables/response_wfe_fov_full_G22_cv1.arrow",
+   "phases": "sampling_phases(n, 101 + k; sm = true), k = 1..32 (full-grid streams)",
+   "source_table_version": "wfe_fov_full/5231fe3/phoenix/v3gridG22/cv1",
+   "model": "rung2_ref onboard inner SMResolution with the conflict box removed (conflict_al = conflict_ac = -1e6)",
+   "axes": "{\"dG\":[0.0,0.05,0.1,0.25,0.5,1.0,1.5,2.0,2.5,3.0,3.5,4.0,4.5,5.0,5.5,6.0,6.5,7.0,7.5,8.0,8.5,9.0,9.5,10.0],\"rho_al\":[0.0,10.0,20.0,30.0,40.0,50.0,60.0,70.0,80.0,90.0,100.0,110.0,120.0,130.0,140.0,150.0,160.0,170.0,180.0,190.0,200.0,225.0,250.0,275.0,300.0,325.0,350.0,375.0,400.0,425.0,450.0,475.0,500.0,525.0,550.0,575.0,600.0,625.0,650.0,675.0,700.0,725.0,750.0,775.0,800.0,825.0,850.0,875.0,900.0,925.0,950.0,975.0,1000.0,1100.0,1200.0,1300.0,1400.0,1500.0,1600.0,1700.0,1800.0,1900.0,2000.0,2100.0,2200.0,2300.0,2400.0,2500.0,2600.0,2700.0,2800.0,2900.0,3000.0],\"G\":[2.0,3.0,4.0,4.5,5.0,5.25,5.5,5.75,6.0,6.3,6.5,7.0,8.0,10.0,12.0,13.0,14.5,16.0,17.0,19.0,20.0,20.5,21.0,21.5,22.0],\"rho_ac\":[0.0,30.0,60.0,90.0,120.0,150.0,180.0,210.0,240.0,270.0,300.0,330.0,360.0,390.0,420.0,450.0,480.0,510.0,540.0,570.0,600.0,700.0,800.0,900.0,1000.0,1100.0,1200.0,1300.0,1400.0,1500.0,1600.0,1700.0,1800.0,1900.0,2000.0,2100.0,2200.0,2300.0,2400.0,2500.0,2600.0,2700.0,2800.0,2900.0,3000.0]}",
+   "order": "G, dG, rho_al, rho_ac (rho_ac fastest)",
+   "params": "SMResolution(0.049787068367863944, 0.6616283901185024, 5.518226792188078, 1278.8591972624079, 736.2586113176189, 20.0, 8.0, 0.0, :full, 8.0, 4.0, true)",
+   "n_phases": "32"
+  },
+  "scanlaw": "$GAIATWIN_PROJECT/gaia/GaiaTwin-regression-data/scanlaw_dr3.arrow"
+ }
+}
